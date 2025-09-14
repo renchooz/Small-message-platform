@@ -1,4 +1,4 @@
-# WhatsApp Web Clone – Full Stack [https://rapidquest-1-ctls.onrender.com/]
+# WhatsApp Web Clone – Full Stack 
 
 A full-stack **WhatsApp Web–like chat application** that:
 - Processes **WhatsApp Business API–style webhook payloads**
